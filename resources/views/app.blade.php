@@ -5,7 +5,8 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="google-site-verification" content="0nBxRCPPHtkp1iUrgugswir3BmRhM6YzUZLRJbfdVHk">
 
-        <title inertia>{{ config('app.name', 'Laravel') }}</title>
+        <title inertia>Ardi Alfarisi | Portfolio</title>
+        <meta name="description" content="Portfolio Ardi Alfarisi - Full Stack Developer, UI/UX Designer, and Data Analyst. Showcasing projects in Laravel, React, Firebase, and more.">
 
         <!-- Fonts -->
         <link rel="icon" type="image/png" href="{{ asset('assets/foto-ardi.png') }}">
