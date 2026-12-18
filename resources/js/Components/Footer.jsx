@@ -30,9 +30,9 @@ const Footer = () => {
 ];
 
     const tracks = [
-        { title: 'Quick Love', artist: 'Reality Club', img: '/assets/RC.jpg', embedUrl: 'https://open.spotify.com/embed/track/1uVzX5mp8zTj5gYaZGX6Lo?utm_source=generator' },
+        { title: 'So Easy (To Fall In Love)', artist: 'Olivia Dean', img: '/assets/oliviadean.jpg', embedUrl: 'https://open.spotify.com/embed/track/6sGIMrtIzQjdzNndVxe397?utm_source=generator' },
         { title: 'Free Love', artist: 'HONNE', img: '/assets/honne.jpg', embedUrl: 'https://open.spotify.com/embed/track/0GPJSHYaXh8rZSSJoUMgyl?utm_source=generator' },
-        { title: 'Crush', artist: 'Johnny Stimson', img: '/assets/JS.jpg', embedUrl: 'https://open.spotify.com/embed/track/7w93WrvlfeUQk8bwRBX14O?utm_source=generator' }
+        { title: 'Main', artist: 'HIVI!', img: '/assets/Hivi.jpg', embedUrl: 'https://open.spotify.com/embed/track/0QVIgEAf6L2jHs9RNSue2W?utm_source=generator' }
     ];
 
     // Fungsi UX: Scroll ke atas dengan halus
